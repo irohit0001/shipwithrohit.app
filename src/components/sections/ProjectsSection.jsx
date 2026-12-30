@@ -33,7 +33,7 @@ export default function ProjectsSection() {
       <SectionHeader
         label="Projects"
         title="Selected work"
-        subtitle="Product builds across AI recruiting, ML search, and education platforms."
+        subtitle="Shipped products and builds across AI recruiting, ML search, education, and independent tools."
       />
 
       <motion.div
@@ -60,12 +60,14 @@ export default function ProjectsSection() {
               ))}
             </div>
             <div className="card-links">
-              <a href={project.github} target="_blank" rel="noopener noreferrer">
-                GitHub
-              </a>
               {project.live && (
                 <a href={project.live} target="_blank" rel="noopener noreferrer">
                   Live
+                </a>
+              )}
+              {project.github && (
+                <a href={project.github} target="_blank" rel="noopener noreferrer">
+                  GitHub
                 </a>
               )}
             </div>

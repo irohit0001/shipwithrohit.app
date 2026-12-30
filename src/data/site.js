@@ -89,6 +89,28 @@ export const journey = [
 
 export const projects = [
   {
+    title: "Stint — Focus Timer for the Mac Menu Bar",
+    description:
+      "Native macOS menu-bar focus timer that rings when time is up, keeps counting until you choose, and saves every session. Shortcuts, Slack and iCloud sync are built in.",
+    tags: ["Swift", "macOS", "Shortcuts", "iCloud"],
+    live: "https://stint.seerohit.works",
+    github: "https://github.com/irohit0001/stint",
+  },
+  {
+    title: "Mogostore — Digital Products Store",
+    description:
+      "Storefront for selling digital products with instant delivery links by email, customer downloads, accounts, and online payments through Razorpay — UPI, cards, net banking, wallets and EMI.",
+    tags: ["TypeScript", "Razorpay", "Payments", "E-commerce"],
+    live: "https://mogostore.tech",
+  },
+  {
+    title: "Quotes — Read and Add Quotes",
+    description:
+      "Quotes web app with a paginated feed of over a thousand quotes, adjustable page size, and account login so readers can add their own.",
+    tags: ["Angular", "TypeScript", "REST API"],
+    live: "https://quotes.seerohit.works",
+  },
+  {
     title: "Velocity-HR - AI Recruitment Platform",
     description:
       "AI recruitment SaaS with resume screening, candidate matching, and fast interview scheduling — cut hiring cycle time by around 60% for early adopters.",
